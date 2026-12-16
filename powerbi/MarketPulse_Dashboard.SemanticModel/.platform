@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MarketPulse_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "16646eae-a7d6-45a6-87bb-c21bdf1d3b84"
+  }
+}
